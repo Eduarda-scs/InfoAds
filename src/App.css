@@ -1,0 +1,6 @@
+/* App-specific styles - Most styling is handled by the design system in index.css */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
